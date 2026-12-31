@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#a98155" stop-opacity="0.28"/>
+      <stop offset="48%" stop-color="#1c120c" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0b0b0a" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="crema" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d5bd96"/>
+      <stop offset="52%" stop-color="#8b552a"/>
+      <stop offset="100%" stop-color="#2c160b"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="900" fill="#0b0b0a"/>
+  <rect width="1440" height="900" fill="url(#glow)"/>
+  <circle cx="720" cy="405" r="306" fill="none" stroke="#a98155" stroke-opacity="0.14" stroke-width="1"/>
+  
+      <rect x="172.79999999999998" y="486.00000000000006" width="1094.4" height="216" fill="#1f140d" stroke="#a98155" stroke-opacity="0.35"/>
+      <line x1="201.60000000000002" y1="504.00000000000006" x2="201.60000000000002" y2="693" stroke="#a98155" stroke-width="4" stroke-opacity="0.7"/><line x1="251.60000000000002" y1="504.00000000000006" x2="251.60000000000002" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/><line x1="301.6" y1="504.00000000000006" x2="301.6" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/><line x1="351.6" y1="504.00000000000006" x2="351.6" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/><line x1="401.6" y1="504.00000000000006" x2="401.6" y2="693" stroke="#a98155" stroke-width="4" stroke-opacity="0.7"/><line x1="451.6" y1="504.00000000000006" x2="451.6" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/><line x1="501.6" y1="504.00000000000006" x2="501.6" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/><line x1="551.6" y1="504.00000000000006" x2="551.6" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/><line x1="601.6" y1="504.00000000000006" x2="601.6" y2="693" stroke="#a98155" stroke-width="4" stroke-opacity="0.7"/><line x1="651.6" y1="504.00000000000006" x2="651.6" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/><line x1="701.6" y1="504.00000000000006" x2="701.6" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/><line x1="751.6" y1="504.00000000000006" x2="751.6" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/><line x1="801.6" y1="504.00000000000006" x2="801.6" y2="693" stroke="#a98155" stroke-width="4" stroke-opacity="0.7"/><line x1="851.6" y1="504.00000000000006" x2="851.6" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/><line x1="901.6" y1="504.00000000000006" x2="901.6" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/><line x1="951.6" y1="504.00000000000006" x2="951.6" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/><line x1="1001.6" y1="504.00000000000006" x2="1001.6" y2="693" stroke="#a98155" stroke-width="4" stroke-opacity="0.7"/><line x1="1051.6" y1="504.00000000000006" x2="1051.6" y2="693" stroke="#382419" stroke-width="4" stroke-opacity="0.7"/>
+      <rect x="374.40000000000003" y="351" width="210" height="120" rx="4" fill="#131110" stroke="#a98155" stroke-opacity="0.5" stroke-width="2"/>
+      <circle cx="432" cy="180" r="26" fill="#a98155" fill-opacity="0.7"/>
+      <circle cx="720" cy="180" r="26" fill="#d5bd96" fill-opacity="0.8"/>
+      <circle cx="1007.9999999999999" cy="180" r="26" fill="#a98155" fill-opacity="0.7"/>
+      <line x1="432" y1="0" x2="432" y2="153" stroke="#a98155" stroke-width="2"/>
+      <line x1="720" y1="0" x2="720" y2="153" stroke="#a98155" stroke-width="2"/>
+      <line x1="1007.9999999999999" y1="0" x2="1007.9999999999999" y2="153" stroke="#a98155" stroke-width="2"/>
+    
+  <text x="64" y="816" font-family="Georgia, serif" font-size="14" letter-spacing="5" fill="#a98155" opacity="0.9">WALNUT &amp; ANTIQUE BRONZE</text>
+  <text x="64" y="856" font-family="Georgia, serif" font-size="34" fill="#f5f0e8" opacity="0.94">The Main Espresso Bar</text>
+</svg>

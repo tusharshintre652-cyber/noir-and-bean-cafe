@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <radialGradient id="fglow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#8f9e6c" stop-opacity="0.25"/>
+      <stop offset="48%" stop-color="#1e140e" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0b0b0a" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#0b0b0a"/>
+  <rect width="1200" height="900" fill="url(#fglow)"/>
+  <circle cx="600" cy="450" r="290" fill="none" stroke="#8f9e6c" stroke-opacity="0.14" stroke-width="1"/>
+  
+      <ellipse cx="600" cy="580" rx="330" ry="62" fill="#13100d" stroke="#8f9e6c" stroke-opacity="0.45" stroke-width="2"/>
+      <polygon points="360,515 840,515 805,555 395,555" fill="#a8763e"/>
+      <rect x="380" y="480" width="440" height="36" rx="8" fill="#596b3d" fill-opacity="0.88"/>
+      <rect x="385" y="452" width="430" height="28" rx="6" fill="#e5be6f"/>
+      <polygon points="360,410 840,410 815,454 385,454" fill="#b98648"/>
+    
+  <text x="64" y="814" font-family="Georgia, serif" font-size="14" letter-spacing="5" fill="#8f9e6c" opacity="0.9">SAVOURY · PESTO SOURDOUGH</text>
+  <text x="64" y="856" font-family="Georgia, serif" font-size="36" fill="#f5f0e8" opacity="0.95">Gourmet Veg Sandwich</text>
+</svg>

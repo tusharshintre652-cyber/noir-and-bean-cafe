@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update sitemap domain before live deployment
+Sitemap: https://noirandbean.example/sitemap.xml

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <radialGradient id="fglow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#b58a58" stop-opacity="0.25"/>
+      <stop offset="48%" stop-color="#1e140e" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0b0b0a" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#0b0b0a"/>
+  <rect width="1200" height="900" fill="url(#fglow)"/>
+  <circle cx="600" cy="450" r="290" fill="none" stroke="#b58a58" stroke-opacity="0.14" stroke-width="1"/>
+  
+      <ellipse cx="600" cy="575" rx="295" ry="62" fill="#13100d" stroke="#b58a58" stroke-opacity="0.45" stroke-width="2"/>
+      <rect x="440" y="385" width="320" height="170" rx="8" fill="#e9d9c2"/>
+      <rect x="440" y="425" width="320" height="32" fill="#4f2d16"/>
+      <rect x="440" y="495" width="320" height="34" fill="#4f2d16"/>
+      <rect x="440" y="382" width="320" height="22" rx="4" fill="#2c160b"/>
+    
+  <text x="64" y="814" font-family="Georgia, serif" font-size="14" letter-spacing="5" fill="#b58a58" opacity="0.9">DESSERT · HOUSE ESPRESSO</text>
+  <text x="64" y="856" font-family="Georgia, serif" font-size="36" fill="#f5f0e8" opacity="0.95">Tiramisu</text>
+</svg>

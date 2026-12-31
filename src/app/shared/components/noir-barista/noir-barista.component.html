@@ -1,0 +1,99 @@
+<div class="barista-alcove">
+  <button
+    type="button"
+    class="alcove-trigger"
+    [class.active]="panelOpen()"
+    [attr.aria-expanded]="panelOpen()"
+    aria-label="Open The Noir Barista welcome guide"
+    (click)="togglePanel()"
+  >
+    <span class="alcove-frame" aria-hidden="true">
+      <svg viewBox="0 0 24 24" class="alcove-icon" fill="none" stroke="currentColor" stroke-width="1.4">
+        <circle cx="12" cy="8" r="3.4" />
+        <path d="M5.5 20c.8-3.8 3.4-5.8 6.5-5.8s5.7 2 6.5 5.8" />
+        <path d="M9.5 14.4 12 17l2.5-2.6" />
+      </svg>
+    </span>
+    <span class="alcove-label">Concierge</span>
+  </button>
+
+  @if (panelOpen()) {
+    <div
+      class="barista-panel"
+      role="dialog"
+      aria-modal="false"
+      aria-label="THE NOIR BARISTA greeting panel"
+    >
+      <div class="panel-header">
+        <div class="panel-title-group">
+          <span class="panel-eyebrow">Digital Concierge</span>
+          <h2 class="panel-title">The Noir Barista</h2>
+        </div>
+        <button
+          type="button"
+          class="panel-close"
+          aria-label="Close concierge panel"
+          (click)="closePanel()"
+        >
+          &times;
+        </button>
+      </div>
+
+      <div class="panel-stage">
+        <canvas
+          #canvas
+          class="barista-canvas"
+          [class.visible]="modelStatus() === 'loaded'"
+          aria-hidden="true"
+        ></canvas>
+
+        @if (modelStatus() !== 'loaded') {
+          <div class="stage-placeholder">
+            <div class="placeholder-silhouette" aria-hidden="true">
+              <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.15">
+                <circle cx="40" cy="27" r="11" />
+                <path d="M18 68c2.6-13.5 11.2-20 22-20s19.4 6.5 22 20" />
+                <path d="M31 48.5 40 57l9-8.5" />
+                <rect x="27" y="57" width="26" height="11" rx="1" stroke-opacity="0.45" />
+              </svg>
+            </div>
+            @if (modelStatus() === 'loading') {
+              <p class="stage-note">Preparing The Noir Barista…</p>
+            } @else if (modelStatus() === 'missing-asset') {
+              <p class="stage-note">
+                Rigged 3D human asset required at <code>/models/noir-barista.glb</code>.
+                No cartoon primitive substituted.
+              </p>
+            } @else {
+              <p class="stage-note">Static concierge mode (WebGL unavailable).</p>
+            }
+          </div>
+        }
+      </div>
+
+      <div class="panel-greeting">
+        <p>
+          Welcome to NOIR &amp; BEAN.<br />
+          It’s wonderful to have you here.<br />
+          What would you like to explore today?
+        </p>
+
+        <div class="panel-actions">
+          <button type="button" class="action-btn primary" (click)="navigate('/menu')">
+            Explore Our Coffee
+          </button>
+          <button type="button" class="action-btn" (click)="navigate('/menu')">
+            Discover Our Menu
+          </button>
+          <button type="button" class="action-btn" (click)="navigate('/reservation')">
+            Reserve a Table
+          </button>
+        </div>
+
+        <p class="panel-disclaimer">
+          Predefined welcome guide — not a live human or AI chat.
+        </p>
+      </div>
+    </div>
+  }
+</div>

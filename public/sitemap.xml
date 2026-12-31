@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://noirandbean.example with your live production domain -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://noirandbean.example/</loc></url>
+  <url><loc>https://noirandbean.example/menu</loc></url>
+  <url><loc>https://noirandbean.example/story</loc></url>
+  <url><loc>https://noirandbean.example/experience</loc></url>
+  <url><loc>https://noirandbean.example/gallery</loc></url>
+  <url><loc>https://noirandbean.example/reservation</loc></url>
+  <url><loc>https://noirandbean.example/contact</loc></url>
+</urlset>

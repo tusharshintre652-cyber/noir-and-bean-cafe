@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <radialGradient id="fglow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#a98155" stop-opacity="0.25"/>
+      <stop offset="48%" stop-color="#1e140e" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0b0b0a" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#0b0b0a"/>
+  <rect width="1200" height="900" fill="url(#fglow)"/>
+  <circle cx="600" cy="450" r="290" fill="none" stroke="#a98155" stroke-opacity="0.14" stroke-width="1"/>
+  
+      <ellipse cx="600" cy="580" rx="310" ry="58" fill="#13100d" stroke="#a98155" stroke-opacity="0.45" stroke-width="2"/>
+      <rect x="395" y="440" width="410" height="96" rx="22" fill="#8f5f32" stroke="#a98155" stroke-opacity="0.35" stroke-width="2"/>
+      <rect x="420" y="425" width="360" height="44" rx="18" fill="#efe3cf" fill-opacity="0.82"/>
+      <ellipse cx="520" cy="430" rx="65" ry="18" fill="#6b7f48"/>
+      <ellipse cx="655" cy="430" rx="72" ry="18" fill="#523722"/>
+    
+  <text x="64" y="814" font-family="Georgia, serif" font-size="14" letter-spacing="5" fill="#a98155" opacity="0.9">SAVOURY · WILD THYME MUSHROOMS</text>
+  <text x="64" y="856" font-family="Georgia, serif" font-size="36" fill="#f5f0e8" opacity="0.95">Mushroom &amp; Cheese Toast</text>
+</svg>

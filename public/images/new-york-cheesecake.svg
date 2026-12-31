@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <radialGradient id="fglow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#e0c9a3" stop-opacity="0.25"/>
+      <stop offset="48%" stop-color="#1e140e" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0b0b0a" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#0b0b0a"/>
+  <rect width="1200" height="900" fill="url(#fglow)"/>
+  <circle cx="600" cy="450" r="290" fill="none" stroke="#e0c9a3" stroke-opacity="0.14" stroke-width="1"/>
+  
+      <ellipse cx="600" cy="575" rx="290" ry="62" fill="#14110e" stroke="#e0c9a3" stroke-opacity="0.45" stroke-width="2"/>
+      <polygon points="430,445 770,400 770,545 430,565" fill="#eadbc2" stroke="#e0c9a3" stroke-opacity="0.3" stroke-width="2"/>
+      <polygon points="430,545 770,525 770,550 430,568" fill="#8b5d2e"/>
+      <polygon points="430,445 770,400 665,375 430,445" fill="#f7efe3"/>
+    
+  <text x="64" y="814" font-family="Georgia, serif" font-size="14" letter-spacing="5" fill="#e0c9a3" opacity="0.9">DESSERT · SLOW-BAKED VELVET</text>
+  <text x="64" y="856" font-family="Georgia, serif" font-size="36" fill="#f5f0e8" opacity="0.95">New York Cheesecake</text>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#d5bd96" stop-opacity="0.28"/>
+      <stop offset="48%" stop-color="#1c120c" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0b0b0a" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="crema" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d5bd96"/>
+      <stop offset="52%" stop-color="#8b552a"/>
+      <stop offset="100%" stop-color="#2c160b"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#0b0b0a"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+  <circle cx="600" cy="360" r="272" fill="none" stroke="#d5bd96" stroke-opacity="0.14" stroke-width="1"/>
+  
+      <ellipse cx="600" cy="544" rx="230" ry="44" fill="#0d0907" stroke="#d5bd96" stroke-opacity="0.45" stroke-width="2"/>
+      <path d="M 420 336 Q 432 528 600 528 Q 768 528 780 336 Z" fill="#171210" stroke="#d5bd96" stroke-opacity="0.35" stroke-width="2"/>
+      <path d="M 768 368 C 864 368, 876 463.99999999999994, 732 472" fill="none" stroke="#d5bd96" stroke-opacity="0.5" stroke-width="14" stroke-linecap="round"/>
+      <ellipse cx="600" cy="336" rx="180" ry="34" fill="url(#crema)" stroke="#d5bd96" stroke-width="2.5"/>
+      <path d="M 540 272 Q 504 200 564 136" fill="none" stroke="#f5f0e8" stroke-opacity="0.18" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 624 264 Q 672.0000000000001 184 600 112.00000000000001" fill="none" stroke="#d5bd96" stroke-opacity="0.2" stroke-width="8" stroke-linecap="round"/>
+    
+  <text x="64" y="716" font-family="Georgia, serif" font-size="14" letter-spacing="5" fill="#d5bd96" opacity="0.9">ESPRESSO · COCOA VEIL</text>
+  <text x="64" y="756" font-family="Georgia, serif" font-size="34" fill="#f5f0e8" opacity="0.94">Velvet Cappuccino</text>
+</svg>

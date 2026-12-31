@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <radialGradient id="fglow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#c39d72" stop-opacity="0.25"/>
+      <stop offset="48%" stop-color="#1e140e" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0b0b0a" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#0b0b0a"/>
+  <rect width="1200" height="900" fill="url(#fglow)"/>
+  <circle cx="600" cy="450" r="290" fill="none" stroke="#c39d72" stroke-opacity="0.14" stroke-width="1"/>
+  
+      <ellipse cx="600" cy="560" rx="280" ry="60" fill="#14100e" stroke="#c39d72" stroke-opacity="0.45" stroke-width="2"/>
+      <ellipse cx="600" cy="465" rx="185" ry="96" fill="#7c4720"/>
+      <path d="M 600 465 m -140 0 a 140 70 0 1 0 280 0 a 105 52 0 1 0 -210 0 a 68 34 0 1 0 136 0" fill="none" stroke="#f5ede0" stroke-width="14" stroke-linecap="round"/>
+    
+  <text x="64" y="814" font-family="Georgia, serif" font-size="14" letter-spacing="5" fill="#c39d72" opacity="0.9">BAKERY · MASCARPONE GLAZE</text>
+  <text x="64" y="856" font-family="Georgia, serif" font-size="36" fill="#f5f0e8" opacity="0.95">Cinnamon Roll</text>
+</svg>

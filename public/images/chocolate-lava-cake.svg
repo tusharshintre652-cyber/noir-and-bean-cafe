@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <radialGradient id="fglow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#a98155" stop-opacity="0.25"/>
+      <stop offset="48%" stop-color="#1e140e" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0b0b0a" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#0b0b0a"/>
+  <rect width="1200" height="900" fill="url(#fglow)"/>
+  <circle cx="600" cy="450" r="290" fill="none" stroke="#a98155" stroke-opacity="0.14" stroke-width="1"/>
+  
+      <ellipse cx="600" cy="575" rx="290" ry="64" fill="#13100d" stroke="#a98155" stroke-opacity="0.45" stroke-width="2"/>
+      <ellipse cx="600" cy="545" rx="210" ry="42" fill="#210d05"/>
+      <path d="M 470 535 Q 485 370 600 370 Q 715 370 730 535 Z" fill="#2b160c" stroke="#a98155" stroke-opacity="0.28" stroke-width="2"/>
+      <path d="M 565 415 Q 585 490 540 548 Q 625 560 660 540 Q 625 480 635 415 Z" fill="#150702" stroke="#a98155" stroke-opacity="0.4" stroke-width="2"/>
+    
+  <text x="64" y="814" font-family="Georgia, serif" font-size="14" letter-spacing="5" fill="#a98155" opacity="0.9">DESSERT · MOLTEN DARK CORE</text>
+  <text x="64" y="856" font-family="Georgia, serif" font-size="36" fill="#f5f0e8" opacity="0.95">Chocolate Lava Cake</text>
+</svg>

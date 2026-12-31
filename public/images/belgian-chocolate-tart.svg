@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#a98155" stop-opacity="0.28"/>
+      <stop offset="48%" stop-color="#1c120c" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0b0b0a" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="crema" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d5bd96"/>
+      <stop offset="52%" stop-color="#8b552a"/>
+      <stop offset="100%" stop-color="#2c160b"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#0b0b0a"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+  <circle cx="600" cy="360" r="272" fill="none" stroke="#a98155" stroke-opacity="0.14" stroke-width="1"/>
+  
+      <ellipse cx="600" cy="528" rx="280" ry="58" fill="#14110f" stroke="#a98155" stroke-opacity="0.5" stroke-width="2.5"/>
+      <ellipse cx="600" cy="455.99999999999994" rx="175" ry="50" fill="#4f2f18"/>
+      <ellipse cx="600" cy="424" rx="165" ry="44" fill="#21120b" stroke="#a98155" stroke-opacity="0.28" stroke-width="2"/>
+      <ellipse cx="600" cy="408" rx="115" ry="24" fill="#a98155" fill-opacity="0.15"/>
+    
+  <text x="64" y="716" font-family="Georgia, serif" font-size="14" letter-spacing="5" fill="#a98155" opacity="0.9">72% DARK GANACHE · SEA SALT</text>
+  <text x="64" y="756" font-family="Georgia, serif" font-size="34" fill="#f5f0e8" opacity="0.94">Belgian Chocolate Tart</text>
+</svg>
